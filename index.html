@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Pou | Charcutier Traiteur Pâtissier à Paris</title>
+    <meta name="description" content="Maison Pou - Charcutier, traiteur et pâtissier artisanal à Paris depuis 1830. Fabrication artisanale, produits d'origine française.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C4A265;
+            --dark: #1a1a1a;
+            --cream: #F5F2EB;
+            --burgundy: #722F37;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1920&q=80') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+        }
+        
+        .hero-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            margin-bottom: 0.5rem;
+            color: var(--gold);
+        }
+        
+        .hero-since {
+            font-size: 1rem;
+            letter-spacing: 0.3em;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .hero-tagline {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+        
+        .hero-services {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+        
+        .hero-services span {
+            padding: 0.5rem 1.5rem;
+            border: 1px solid var(--gold);
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+        }
+        
+        .cta-btn {
+            background: var(--gold);
+            color: var(--dark);
+            padding: 1rem 3rem;
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-btn:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+        
+        /* About Section */
+        .about {
+            padding: 6rem 2rem;
+            background: var(--cream);
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--burgundy);
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: var(--gold);
+            letter-spacing: 0.2em;
+            margin-bottom: 3rem;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .about-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            color: #444;
+        }
+        
+        .about-image {
+            height: 400px;
+            background: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800&q=80') center/cover;
+            border-radius: 4px;
+        }
+        
+        /* Services Grid */
+        .services {
+            padding: 6rem 2rem;
+            background: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        
+        .service-card {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: var(--cream);
+            border-radius: 4px;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .service-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--burgundy);
+        }
+        
+        .service-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 6rem 2rem;
+            background: var(--dark);
+            color: white;
+        }
+        
+        .contact .section-title {
+            color: white;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            text-align: center;
+        }
+        
+        .contact-item h4 {
+            color: var(--gold);
+            font-size: 1rem;
+            letter-spacing: 0.15em;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-item p, .contact-item a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        
+        .contact-item a:hover {
+            color: var(--gold);
+        }
+        
+        /* Footer */
+        footer {
+            background: #111;
+            padding: 2rem;
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .social-links {
+            margin-bottom: 1rem;
+        }
+        
+        .social-links a {
+            color: var(--gold);
+            text-decoration: none;
+            margin: 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-logo { font-size: 2.5rem; }
+            .hero-tagline { font-size: 1.3rem; }
+            .about-content { grid-template-columns: 1fr; }
+            .services-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-logo">MAISON POU</div>
+        <div class="hero-since">— DEPUIS 1830 —</div>
+        <h1 class="hero-tagline">L'art de la charcuterie et de la pâtisserie artisanale au cœur de Paris</h1>
+        <div class="hero-services">
+            <span>CHARCUTERIE</span>
+            <span>TRAITEUR</span>
+            <span>PÂTISSERIE</span>
+        </div>
+        <a href="#contact" class="cta-btn">NOUS CONTACTER</a>
+    </section>
+    
+    <section class="about">
+        <div class="container">
+            <p class="section-subtitle">NOTRE HISTOIRE</p>
+            <h2 class="section-title">Un Savoir-Faire Ancestral</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Depuis près de deux siècles, <strong>Maison Pou</strong> perpétue la tradition de l'excellence gastronomique parisienne. Notre maison, fondée en 1830, est le fruit d'un savoir-faire transmis de génération en génération.</p>
+                    <p>Nous sélectionnons avec soin les meilleurs produits d'origine française pour créer des charcuteries, plats traiteur et pâtisseries d'exception. Chaque création est le reflet de notre passion et de notre engagement envers la qualité.</p>
+                    <p>Reconnus par <strong>Gault & Millau</strong>, nous sommes fiers de proposer des classiques revisités comme notre légendaire forêt noire, notre opéra, ou encore notre superbe baba au rhum.</p>
+                </div>
+                <div class="about-image"></div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="services">
+        <div class="container">
+            <p class="section-subtitle">NOS MÉTIERS</p>
+            <h2 class="section-title">Trois Arts, Une Maison</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🥩</div>
+                    <h3>Charcuterie</h3>
+                    <p>Saucissons, pâtés, terrines et jambons artisanaux préparés selon les méthodes traditionnelles françaises.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Traiteur</h3>
+                    <p>Plateaux repas, cocktails, buffets et réceptions. Nous accompagnons vos événements professionnels et privés.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎂</div>
+                    <h3>Pâtisserie</h3>
+                    <p>Gâteaux classiques et créations originales : forêt noire, opéra, tartelettes, rocher pistache et plus encore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact" id="contact">
+        <div class="container">
+            <p class="section-subtitle">RENDEZ-NOUS VISITE</p>
+            <h2 class="section-title">Contact & Horaires</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h4>ADRESSE</h4>
+                    <p>Paris 17ème<br>Île-de-France</p>
+                </div>
+                <div class="contact-item">
+                    <h4>HORAIRES</h4>
+                    <p>Lun - Ven : 9h30 - 19h15<br>Samedi : 9h00 - 19h15</p>
+                </div>
+                <div class="contact-item">
+                    <h4>CONTACT</h4>
+                    <p>Tél : <a href="tel:0143801924">01 43 80 19 24</a><br>
+                    <a href="mailto:traiteur@maisonpou.com">traiteur@maisonpou.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="social-links">
+            <a href="https://www.instagram.com/maison_pou/" target="_blank" rel="noopener">📸 Instagram</a>
+        </div>
+        <p>© 2026 Maison Pou — Charcutier Traiteur Pâtissier à Paris</p>
+    </footer>
+</body>
+</html>
